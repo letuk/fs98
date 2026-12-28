@@ -1,0 +1,20 @@
+# Retail installation (proprietary input, supplied locally)
+/original/
+
+# Extracted toolchain, Python environment, build output and generated reports
+/tools/
+/.venv/
+/.uv-cache/
+/build/
+/reports/
+__pycache__/
+
+# Ghidra projects and raw exports derived from the retail code
+/analysis/
+
+# Machine-specific paths and notes
+/AGENTS.local.md
+/CLAUDE.local.md
+/.claude/
+reccmp-user.yml
+reccmp-build.yml

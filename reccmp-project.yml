@@ -1,0 +1,18 @@
+# The original and rebuilt paths are machine-local. scripts/report.py writes them
+# to reccmp-user.yml and build/reccmp-build.yml.
+targets:
+  FLTSIM98:
+    filename: FLTSIM98.EXE
+    source-root: src/FLTSIM98
+    hash:
+      sha256: e9148fd5be4dd5aabe859771c1aba54fb553c4f1c46563391386e64354c283b9
+  SIM1:
+    filename: SIM1.sim
+    source-root: src/sim/SIM1
+    hash:
+      sha256: 0d21290ce647eec02a731cb98bc08b9c89f9fe619a5eef9ad38fb1167fca4b8b
+  MAIN:
+    filename: MAIN.DLL
+    source-root: src/modules/MAIN
+    hash:
+      sha256: aa975219c67d621a18a14a71bd389200fc4b89e50c24a03dd2f91fa341127930
